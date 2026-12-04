@@ -1,4 +1,4 @@
-# 一秒三十格 · 暗潮灵能 Galgame
+# 暗潮灵能 Galgame
 
 ![V7 黑白漫画分镜，灵能者展开环绕牌阵](docs/manga-v7.jpg)
 
