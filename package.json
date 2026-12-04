@@ -1,0 +1,18 @@
+{
+  "name": "psyker-manga-galgame-mv",
+  "version": "7.0.0",
+  "private": true,
+  "description": "Source project for the final Psyker manga Galgame music video.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "render": "python film/tools/build_full.py",
+    "verify": "node --require ./film/tools/windows-hide.cjs film/tools/inspect_full.mjs --geometry-only"
+  },
+  "devDependencies": {
+    "playwright-core": "1.64.1"
+  }
+}

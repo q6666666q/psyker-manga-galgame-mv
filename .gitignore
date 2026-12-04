@@ -1,0 +1,7 @@
+/node_modules/
+/render/
+/_tasks/
+/.env
+/.env.*
+__pycache__/
+*.mp4

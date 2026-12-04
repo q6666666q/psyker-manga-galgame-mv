@@ -1,0 +1,845 @@
+{
+  "source": "docs/FULL_STORYBOARD.md",
+  "type_cps": 26,
+  "speaker": "灵能酱",
+  "strings": {
+    "title": "みむかゥわナイストライ",
+    "chapter": [
+      "第１話",
+      "霊能ちゃん攻略大作戦！"
+    ],
+    "rounds": [
+      "ROUND 1 · YOUR TURN",
+      "ROUND 2 · YOUR TURN"
+    ],
+    "affection": "好感度",
+    "retry": "▶ 再挑战一次？",
+    "retry_yes": "▶ YES！",
+    "bubble": "♥+1?"
+  },
+  "dialogue": [
+    {
+      "id": "d01",
+      "start": 2.38,
+      "end": 5.0,
+      "kind": "system",
+      "text": "【新局开始】目标：赢下牌局并攻略灵能酱！"
+    },
+    {
+      "id": "d02",
+      "start": 5.4,
+      "end": 11.57,
+      "kind": "thought",
+      "text": "（这次一定要靠牌技拿下她的好感……！）"
+    },
+    {
+      "id": "d03",
+      "start": 11.57,
+      "end": 14.04,
+      "kind": "dialogue",
+      "text": "哎呀～？手牌多到爆啦笑死人w"
+    },
+    {
+      "id": "d04",
+      "start": 14.04,
+      "end": 15.98,
+      "kind": "dialogue",
+      "text": "下个回合我就赢定啦♡"
+    },
+    {
+      "id": "d05",
+      "start": 15.98,
+      "end": 18.01,
+      "kind": "dialogue",
+      "text": "快教教我怎么才能这么弱鸡♡"
+    },
+    {
+      "id": "d06",
+      "start": 18.01,
+      "end": 19.74,
+      "kind": "dialogue",
+      "text": "杂・鱼・酱♡"
+    },
+    {
+      "id": "d07",
+      "start": 19.74,
+      "end": 21.7,
+      "kind": "dialogue",
+      "text": "喂，输得太难看可不行哦～"
+    },
+    {
+      "id": "d08",
+      "start": 21.7,
+      "end": 23.68,
+      "kind": "dialogue",
+      "text": "来嘛 加～油♡ 加～油♡"
+    },
+    {
+      "id": "d09",
+      "start": 23.68,
+      "end": 25.48,
+      "kind": "dialogue",
+      "text": "认真起来就能赢的对吧（笑）"
+    },
+    {
+      "id": "d10",
+      "start": 25.48,
+      "end": 27.4,
+      "kind": "dialogue",
+      "text": "快・点・让・我・看・看♡"
+    },
+    {
+      "id": "d11",
+      "start": 27.4,
+      "end": 31.18,
+      "kind": "glitch",
+      "text": "手牌 +10！？完全出不去啊……！"
+    },
+    {
+      "id": "d12",
+      "start": 31.18,
+      "end": 33.29,
+      "kind": "dialogue",
+      "text": "这家伙可是公认的——"
+    },
+    {
+      "id": "d13",
+      "start": 33.29,
+      "end": 36.67,
+      "kind": "dialogue",
+      "text": "胆・小・鬼♡"
+    },
+    {
+      "id": "d14",
+      "start": 36.67,
+      "end": 37.13,
+      "kind": "dialogue",
+      "text": "哈哈哈～比哭唧唧还逊♡"
+    },
+    {
+      "id": "d15",
+      "start": 37.13,
+      "end": 39.1,
+      "kind": "dialogue",
+      "text": "活该啦♡"
+    },
+    {
+      "id": "d16",
+      "start": 39.1,
+      "end": 40.83,
+      "kind": "dialogue",
+      "text": "你是个笨蛋♡"
+    },
+    {
+      "id": "d17",
+      "start": 40.83,
+      "end": 42.389,
+      "kind": "dialogue",
+      "text": "嘘……"
+    },
+    {
+      "id": "d18",
+      "start": 42.389,
+      "end": 44.292,
+      "kind": "thought",
+      "text": "今天／一定要／攻略她"
+    },
+    {
+      "id": "d19",
+      "start": 44.292,
+      "end": 46.194,
+      "kind": "dialogue",
+      "text": "还要继续吗？"
+    },
+    {
+      "id": "d20",
+      "start": 46.194,
+      "end": 47.145,
+      "kind": "dialogue",
+      "text": "好——"
+    },
+    {
+      "id": "d21",
+      "start": 47.145,
+      "end": 48.096,
+      "kind": "dialogue",
+      "text": "游戏结束！"
+    },
+    {
+      "id": "d22",
+      "start": 48.096,
+      "end": 49.999,
+      "kind": "dialogue",
+      "text": "……嗯哼～？挺努力的嘛，Nice try♡"
+    },
+    {
+      "id": "d23",
+      "start": 50.49,
+      "end": 52.21,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大"
+    },
+    {
+      "id": "d24",
+      "start": 52.21,
+      "end": 54.18,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大笨"
+    },
+    {
+      "id": "d25",
+      "start": 54.18,
+      "end": 56.01,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大笨蛋♡"
+    },
+    {
+      "id": "d26",
+      "start": 56.01,
+      "end": 57.1135,
+      "kind": "dialogue",
+      "text": "在酸雨里被埋掉吧♡"
+    },
+    {
+      "id": "d27",
+      "start": 58.12,
+      "end": 59.94,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……笨♡"
+    },
+    {
+      "id": "d28",
+      "start": 59.94,
+      "end": 61.79,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……蛋♡"
+    },
+    {
+      "id": "d29",
+      "start": 61.79,
+      "end": 63.29,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡"
+    },
+    {
+      "id": "d30",
+      "start": 65.21,
+      "end": 67.0,
+      "kind": "system",
+      "text": "LOADING ROUND 2…"
+    },
+    {
+      "id": "d31",
+      "start": 67.0,
+      "end": 72.6,
+      "kind": "thought",
+      "text": "第二局／看穿她的习惯／就能赢！"
+    },
+    {
+      "id": "d32",
+      "start": 81.63,
+      "end": 87.13,
+      "kind": "thought",
+      "text": "其实……她不嘲讽人的时候／还挺好看的……"
+    },
+    {
+      "id": "d33",
+      "start": 95.89,
+      "end": 97.89,
+      "kind": "dialogue",
+      "text": "怎么不出牌？"
+    },
+    {
+      "id": "d34",
+      "start": 97.89,
+      "end": 99.82,
+      "kind": "dialogue",
+      "text": "你该不会怂了吧？"
+    },
+    {
+      "id": "d35",
+      "start": 99.82,
+      "end": 101.63,
+      "kind": "dialogue",
+      "text": "真是逊爆了"
+    },
+    {
+      "id": "d36",
+      "start": 101.63,
+      "end": 102.65,
+      "kind": "dialogue",
+      "text": "快・点・出・牌"
+    },
+    {
+      "id": "d37",
+      "start": 103.68,
+      "end": 105.81,
+      "kind": "dialogue",
+      "text": "杂鱼杂鱼杂鱼杂鱼——"
+    },
+    {
+      "id": "d38",
+      "start": 105.81,
+      "end": 107.67,
+      "kind": "dialogue",
+      "text": "杂鱼杂鱼杂鱼杂鱼——"
+    },
+    {
+      "id": "d39",
+      "start": 107.67,
+      "end": 109.62,
+      "kind": "dialogue",
+      "text": "杂鱼杂鱼杂鱼杂鱼——"
+    },
+    {
+      "id": "d40",
+      "start": 111.2,
+      "end": 113.02,
+      "kind": "dialogue",
+      "text": "呐，快点出牌嘛？"
+    },
+    {
+      "id": "d41",
+      "start": 113.02,
+      "end": 114.98,
+      "kind": "dialogue",
+      "text": "如果你能赢过我的话……"
+    },
+    {
+      "id": "d42",
+      "start": 114.98,
+      "end": 116.89,
+      "kind": "dialogue",
+      "text": "不管这家伙提什么要求，我都乖乖听你的哦♡"
+    },
+    {
+      "id": "d43",
+      "start": 116.89,
+      "end": 118.83,
+      "kind": "dialogue",
+      "text": "……嘛，反正你也赢不了啦♡（笑）"
+    },
+    {
+      "id": "d44",
+      "start": 118.83,
+      "end": 120.73,
+      "kind": "dialogue",
+      "text": "光荣提拔你当垫脚石！"
+    },
+    {
+      "id": "d45",
+      "start": 120.73,
+      "end": 122.67,
+      "kind": "dialogue",
+      "text": "弱鸡到家的家伙♡"
+    },
+    {
+      "id": "d46",
+      "start": 122.67,
+      "end": 124.69,
+      "kind": "dialogue",
+      "text": "说到底，你也只是上个时代的——"
+    },
+    {
+      "id": "d47",
+      "start": 124.69,
+      "end": 124.9,
+      "kind": "dialogue",
+      "text": "败・北・者♡"
+    },
+    {
+      "id": "d48",
+      "start": 126.29,
+      "end": 128.54,
+      "kind": "dialogue",
+      "text": "哈哈哈～比哭唧唧还逊♡"
+    },
+    {
+      "id": "d49",
+      "start": 128.54,
+      "end": 130.58,
+      "kind": "dialogue",
+      "text": "活该啦♡"
+    },
+    {
+      "id": "d50",
+      "start": 130.58,
+      "end": 132.12,
+      "kind": "dialogue",
+      "text": "你是个笨蛋♡"
+    },
+    {
+      "id": "d51",
+      "start": 132.12,
+      "end": 133.94,
+      "kind": "dialogue",
+      "text": "嘘……"
+    },
+    {
+      "id": "d52",
+      "start": 133.94,
+      "end": 136.07,
+      "kind": "dialogue",
+      "text": "哈哈哈～比哭唧唧还逊♡"
+    },
+    {
+      "id": "d53",
+      "start": 136.07,
+      "end": 138.06,
+      "kind": "dialogue",
+      "text": "活该啦♡"
+    },
+    {
+      "id": "d54",
+      "start": 138.06,
+      "end": 139.95,
+      "kind": "dialogue",
+      "text": "游戏结束！"
+    },
+    {
+      "id": "d55",
+      "start": 139.95,
+      "end": 141.66,
+      "kind": "dialogue",
+      "text": "……嗯哼～？这把也算 Nice try 啦♡"
+    },
+    {
+      "id": "d56",
+      "start": 141.89,
+      "end": 143.69,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大"
+    },
+    {
+      "id": "d57",
+      "start": 143.69,
+      "end": 145.62,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大笨"
+    },
+    {
+      "id": "d58",
+      "start": 145.62,
+      "end": 147.4,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……大笨蛋♡"
+    },
+    {
+      "id": "d59",
+      "start": 147.4,
+      "end": 148.5425,
+      "kind": "dialogue",
+      "text": "在酸雨里被埋掉吧♡"
+    },
+    {
+      "id": "d60",
+      "start": 149.61,
+      "end": 151.36,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……笨♡"
+    },
+    {
+      "id": "d61",
+      "start": 151.36,
+      "end": 153.18,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡ ……蛋♡"
+    },
+    {
+      "id": "d62",
+      "start": 153.18,
+      "end": 154.75,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡"
+    },
+    {
+      "id": "d63",
+      "start": 154.75,
+      "end": 156.62,
+      "kind": "dialogue",
+      "text": "真是无聊的最终回呢，承让啦♡"
+    },
+    {
+      "id": "d64",
+      "start": 157.12,
+      "end": 158.82,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡"
+    },
+    {
+      "id": "d65",
+      "start": 158.82,
+      "end": 160.67,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡"
+    },
+    {
+      "id": "d66",
+      "start": 160.67,
+      "end": 162.27,
+      "kind": "dialogue",
+      "text": "杂鱼♡ 杂鱼♡"
+    },
+    {
+      "id": "d67",
+      "start": 172.23,
+      "end": 174.2,
+      "kind": "dialogue",
+      "text": "快认输吧♡ 认输吧♡ ……好不好嘛？"
+    },
+    {
+      "id": "d68",
+      "start": 174.2,
+      "end": 176.13,
+      "kind": "dialogue",
+      "text": "把惨败的丑态全亮出来吧♡"
+    },
+    {
+      "id": "d69",
+      "start": 176.13,
+      "end": 177.98,
+      "kind": "dialogue",
+      "text": "快出牌♡ 快出牌♡ 快出牌♡ 快出牌♡"
+    },
+    {
+      "id": "d70",
+      "start": 177.98,
+      "end": 179.6,
+      "kind": "dialogue",
+      "text": "把『败北宣言』给我痛快喊出来吧！！♡"
+    }
+  ],
+  "micro_rests": [
+    [
+      52.85,
+      52.98
+    ],
+    [
+      54.75,
+      54.89
+    ]
+  ],
+  "choices": [
+    {
+      "id": "probe",
+      "act": "M2",
+      "start": 22.8,
+      "end": 25.4,
+      "options": [
+        "硬着头皮甩出一张牌",
+        "顺势夸她笑起来很可爱"
+      ],
+      "cursor": [
+        [
+          22.8,
+          0
+        ],
+        [
+          23.68,
+          0
+        ]
+      ],
+      "confirm": 23.68,
+      "selected": 0
+    },
+    {
+      "id": "confession",
+      "act": "M3",
+      "start": 47.145,
+      "end": 48.41,
+      "options": [
+        "送她一张 +4 万能牌",
+        "夸她的灵能好漂亮",
+        "其实……我喜欢你"
+      ],
+      "cursor": [
+        [
+          47.145,
+          0
+        ],
+        [
+          47.621,
+          1
+        ],
+        [
+          47.859,
+          2
+        ],
+        [
+          48.096,
+          2
+        ]
+      ],
+      "confirm": 48.096,
+      "selected": 2
+    },
+    {
+      "id": "bet",
+      "act": "M5",
+      "start": 115.2,
+      "end": 117.9,
+      "options": [
+        "接受赌约！赢了就跟我交往！",
+        "把你的灵能牌教教我吧",
+        "我只是想多陪你打几局"
+      ],
+      "cursor": [
+        [
+          115.2,
+          1
+        ],
+        [
+          115.6,
+          2
+        ],
+        [
+          116.45,
+          0
+        ],
+        [
+          116.89,
+          0
+        ]
+      ],
+      "confirm": 116.89,
+      "selected": 0
+    }
+  ],
+  "affection": {
+    "initial": {
+      "time": 5.0,
+      "value": 5
+    },
+    "breaks": [
+      {
+        "time": 23.68,
+        "from": 5,
+        "to": 4
+      },
+      {
+        "time": 50.49,
+        "from": 4,
+        "to": 3
+      },
+      {
+        "time": 52.21,
+        "from": 3,
+        "to": 2
+      },
+      {
+        "time": 54.18,
+        "from": 2,
+        "to": 1
+      },
+      {
+        "time": 56.6365,
+        "from": 1,
+        "to": 0
+      },
+      {
+        "time": 108.6,
+        "from": 5,
+        "to": 4
+      },
+      {
+        "time": 141.89,
+        "from": 4,
+        "to": 3
+      },
+      {
+        "time": 143.69,
+        "from": 3,
+        "to": 2
+      },
+      {
+        "time": 145.62,
+        "from": 2,
+        "to": 1
+      },
+      {
+        "time": 148.0645,
+        "from": 1,
+        "to": 0
+      }
+    ],
+    "revive": {
+      "start": 65.21,
+      "value": 5,
+      "step": 0.09,
+      "times": [
+        65.21,
+        65.3,
+        65.39,
+        65.48,
+        65.57
+      ]
+    },
+    "bubble": {
+      "start": 83.5,
+      "pop": 87.1,
+      "end": 87.13,
+      "value": 1
+    }
+  },
+  "box_damage": [
+    {
+      "group": "chorus1",
+      "start": 56.6365,
+      "crack2": 56.8745,
+      "shatter": 57.1135,
+      "pieces": 8,
+      "rebuild": 58.12
+    },
+    {
+      "group": "chorus2",
+      "start": 148.0645,
+      "crack2": 148.3025,
+      "shatter": 148.5425,
+      "pieces": 10,
+      "rebuild": 154.75
+    }
+  ],
+  "endings": [
+    {
+      "time": 63.33,
+      "end": 65.21,
+      "title": "BAD END #01",
+      "subtitle": "攻略失败"
+    },
+    {
+      "time": 179.6,
+      "end": 180.35,
+      "title": "BAD END #02",
+      "subtitle": "彻底败北♡"
+    }
+  ],
+  "colophon": {
+    "start": 180.35,
+    "end": 183.667,
+    "heading": "奥付",
+    "retry_time": 181.2,
+    "retry_flash": 182.6,
+    "credits": [
+      [
+        "曲名",
+        "みむかゥわナイストライ"
+      ],
+      [
+        "演目",
+        "暗潮灵能 Galgame 完整版"
+      ],
+      [
+        "结局",
+        "BAD END 02 / 02　好感度 0 / 5"
+      ],
+      [
+        "制作",
+        "Visual & Audio · @Josef0464"
+      ]
+    ]
+  },
+  "visual_pauses": [
+    [
+      49.72,
+      49.999
+    ],
+    [
+      72.6,
+      73.57
+    ],
+    [
+      87.13,
+      88.81
+    ],
+    [
+      102.65,
+      103.68
+    ],
+    [
+      124.9,
+      126.28
+    ],
+    [
+      141.17,
+      141.66
+    ],
+    [
+      171.65,
+      172.23
+    ]
+  ],
+  "head_hidden": [
+    [
+      63.33,
+      65.21
+    ],
+    [
+      72.6,
+      73.57
+    ],
+    [
+      87.13,
+      88.81
+    ],
+    [
+      102.65,
+      103.68
+    ],
+    [
+      124.9,
+      126.28
+    ],
+    [
+      171.65,
+      172.23
+    ],
+    [
+      179.6,
+      183.96666666666667
+    ]
+  ],
+  "audio_quiet": [
+    [
+      0,
+      11.66
+    ],
+    [
+      81.63,
+      87.13
+    ],
+    [
+      171.65,
+      174.52
+    ],
+    [
+      180.35,
+      183.96666666666667
+    ]
+  ],
+  "manga_lettering": [
+    "ウノッ♡",
+    "クッソワロタ",
+    "う・じ・む・し・ちゃ・ん♡",
+    "い・く・じ・な・し♡",
+    "You're an idiot",
+    "シーッ…",
+    "ドンッ",
+    "GAME SET! ハイ!",
+    "ピコン♡",
+    "ピッ",
+    "ざぁーこ♡",
+    "パンッ",
+    "ばぁー・か♡",
+    "DYNAMITE 33-4!!",
+    "あ・く・し・ろ・よ",
+    "チッ",
+    "ざこ×24",
+    "は・い・ぼ・く・しゃ♡",
+    "敗・北・者♡",
+    "ばぁー♡",
+    "かぁ♡",
+    "間",
+    "出せっ♡",
+    "敗北宣言"
+  ]
+}

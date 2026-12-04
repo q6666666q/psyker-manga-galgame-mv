@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一秒三十格 · 暗潮灵能 Galgame</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="fonts/typefaces.css">
+  <style>
+    html,body { height:100%; margin:0; overflow:hidden; background:#000; }
+    body { display:grid; place-items:center; }
+    canvas { display:block; max-width:100vw; max-height:100vh; }
+  </style>
+</head>
+<body>
+  <canvas id="out" width="1920" height="1080" aria-label="一秒三十格 · 暗潮灵能 Galgame"></canvas>
+  <audio id="mix" preload="none" loop></audio>
+  <script type="module">
+    import { fitCanvas } from './kit.js';
+    import { DURATION, FPS, frameTime } from './timing_full.js';
+    import { render, startFilm } from './film_full.js';
+
+    const args = new URLSearchParams(location.search);
+    const fixed = args.has('frame') || args.has('t');
+    const requested = args.has('frame') ? frameTime(Number(args.get('frame'))) : Number(args.get('t'));
+    const media = document.getElementById('mix');
+    let current = Number.isFinite(requested) ? requested : 0;
+    let paused = fixed;
+    let origin = performance.now() - current * 1000;
+    let frameRequest;
+    function tick(now) {
+      current = media.paused ? ((now - origin) / 1000) % DURATION : media.currentTime;
+      render(current);
+      frameRequest = requestAnimationFrame(tick);
+    }
+    addEventListener('keydown', event => {
+      if (event.code !== 'Space' || event.repeat) return;
+      event.preventDefault();
+      paused = !paused;
+      if (paused) {
+        cancelAnimationFrame(frameRequest);
+        media.pause();
+      } else {
+        origin = performance.now() - current * 1000;
+        if (!media.getAttribute('src')) media.src = '../../audio/full_mix.wav';
+        media.currentTime = Math.max(0, Math.min(DURATION - 1 / FPS, current));
+        media.play().catch(() => {});
+        frameRequest = requestAnimationFrame(tick);
+      }
+    });
+    addEventListener('resize', fitCanvas);
+    fitCanvas();
+    await startFilm();
+    window.draw = render;
+    window.__renderFrame = frameNumber => render(frameTime(frameNumber));
+    render(current);
+    window.__READY__ = window.READY = true;
+    if (!fixed) frameRequest = requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

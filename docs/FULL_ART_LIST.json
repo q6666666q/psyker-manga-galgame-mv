@@ -1,0 +1,900 @@
+[
+  {
+    "id": "ref_char",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": true,
+    "aspect": "4:3",
+    "display_width": 1180,
+    "refs": [],
+    "used_in": [
+      "M3_B1_36.67",
+      "M3_B1_44.29"
+    ],
+    "subject_zh": "【保留重印】角色母稿半身，右手两指夹浮空红焰牌，坏笑看镜头",
+    "red_accent": "指尖卡牌上的灵能火焰",
+    "prompt_core_en": "Existing master reference film/gen/ref_char.png, re-keyed cleanly with prep_v2.py."
+  },
+  {
+    "id": "p_pov",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M3_B1_42.39"
+    ],
+    "subject_zh": "【新版看得见牌面】过肩牌桌视角：玩家手里5张牌正面朝向镜头清晰可见一手烂牌(2♠ 4♣ 5♦ 7♣ 9♠)，对面她托腮坏笑指尖浮青焰牌",
+    "red_accent": "指尖浮空牌的灵能火焰",
+    "prompt_core_en": "CRITICAL CARD-ORIENTATION RULE: The viewer is looking at their OWN hand of playing cards from behind/first-person, so the FRONT FACES (numbers and suit symbols: spades, hearts, clubs, diamonds) of the player's cards MUST face directly toward the camera/viewer—NEVER show the card backs facing the player! Draw classic crisp black-and-white playing card fronts with big readable corner numbers/letters and suit pips (2, 3, 4, 5, 7, 9, 10, J, Q, K, A with ♠ ♥ ♦ ♣). Strictly NO green chroma background—full black-and-white Japanese manga gothic starship cabin background edge to edge. Use attached reference ONLY for the imperial psyker girl's exact face, bob hair, devil-horn clips, cream winged-skull hood, cropped jacket with purity seals, and fishnet fingerless glove on LEFT hand only. Strictly TWO hands per character, no speech bubbles, no text captions outside the card ranks. Over-the-shoulder POV manga panel, 16:9 widescreen. In the lower-left foreground, the back of the viewer's armoured Darktide shoulder and gloved hands holding a trembling fan of 5 playing cards—the FRONT FACES of all 5 cards face the camera clearly showing a terrible mismatched hand: 2 of Spades, 4 of Clubs, 5 of Diamonds, 7 of Clubs, 9 of Spades (crisp white card faces with clear black rank numbers and suit pips, NOT card backs!). Across the small gothic round card table (with a few face-up played cards scattered on the wood) sits the imperial psyker girl leaning on her fishnet-gloved LEFT hand with a smug half-lidded fang grin, her bare right hand floating one single gothic-backed playing card wrapped in crisp hard-edged FLAT PURE RED (#FF0000) psychic flames. Gothic starship cabin with candles, carved arches, and round star window behind her. Her face sits cleanly in the upper two thirds. Only the psychic fire on her floating card is FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "p_slam",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "3:4",
+    "display_width": 860,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_46.67",
+      "M3_B1_55.71",
+      "M6_B2_136.00"
+    ],
+    "subject_zh": "【保留重印】低机位全身拍桌大笑，红焰从牌底炸开（出格白フチ）",
+    "red_accent": "拍桌牌底炸开的灵能火焰",
+    "prompt_core_en": "Existing full-body keyed art film/gen/p_slam.png, re-keyed cleanly with prep_v2.py."
+  },
+  {
+    "id": "p_eyes",
+    "reuse": true,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_45.72",
+      "M3_B1_48.10",
+      "M3_B1_55.23"
+    ],
+    "subject_zh": "【保留重印】眉眼到嘴角大特写，发光红瞳半眯眼露虎牙",
+    "red_accent": "发光虹膜",
+    "prompt_core_en": "Existing full-frame close-up film/gen/p_eyes.png, reprinted with prep_v2.py (normal + hold)."
+  },
+  {
+    "id": "p_zako",
+    "reuse": true,
+    "mode": "key",
+    "bleed_bottom": true,
+    "aspect": "4:3",
+    "display_width": 1220,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_50.00",
+      "M3_B1_58.50",
+      "M5_A3_106.50",
+      "M6_B2_157.12"
+    ],
+    "subject_zh": "【保留重印】双手食指拉眼角杂鱼手势吐舌，手腕缠红焰（仅两手无牌）",
+    "red_accent": "双手腕缠绕的灵能火苗",
+    "prompt_core_en": "Existing keyed art film/gen/p_zako.png, re-keyed cleanly with prep_v2.py."
+  },
+  {
+    "id": "p_chibi",
+    "reuse": true,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 520,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_43.34",
+      "M3_B1_55.47"
+    ],
+    "subject_zh": "【保留重印】Q版2.5头身捂嘴噗噗笑（完整不触边）",
+    "red_accent": "none",
+    "prompt_core_en": "Existing chibi keyed art film/gen/p_chibi.png, re-keyed cleanly with prep_v2.py."
+  },
+  {
+    "id": "f_intro_cover",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1840,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M1_A1_0.00"
+    ],
+    "subject_zh": "单行本第1话扉页全幅：她坐于哥特战舰牌桌边缘翘腿回眸坏笑，身周悬浮三张燃烧红焰牌，留右上方天空/拱窗空间给扉页竖框",
+    "red_accent": "三张悬浮卡牌周围的灵能火焰",
+    "prompt_core_en": "Manga chapter title-page full-frame illustration, 16:9 widescreen. Same character as reference sitting perched playfully on the edge of a carved gothic wood card table inside an imperial cathedral starship cabin, legs crossed in chunky platform boots, leaning slightly forward with a teasing confident grin showing one small fang, looking straight at viewer. Three playing cards float effortlessly beside her left hand wrapped in psychic warp fire. Rich gothic arched stained-glass window onto deep starfield and flickering tall candles behind her; leave clean open space in the upper right quadrant for layout breathing room. Her face sits in the upper-left-center two thirds. Only the psychic warp fire on the three floating cards is FLAT PURE RED (#FF0000). Everything else is crisp black ink and flat light-grey screentone zones on white paper. Fills the frame edge to edge."
+  },
+  {
+    "id": "k_chibi_uno",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 520,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M1_A1_2.38"
+    ],
+    "subject_zh": "Q版2.5头身完整全身：单手高举最后一张冒红焰的牌，眨一只眼调皮吐舌喊UN◯，四边留足纯绿边距",
+    "red_accent": "高举的最后一张牌上的灵能小火苗",
+    "prompt_core_en": "Chibi 2.5-head-tall full-body version of the same character as reference (simplified hood with winged-skull emblem, two little devil-horn clips, cropped jacket with purity seals, fishnet fingerless glove on LEFT hand only, shorts and chunky boots). Dynamic cute pose: jumping slightly off the ground, winking one eye and sticking out her tongue playfully with one tiny fang, holding up one single playing card high in her right hand with psychic warp fire curling around the card. Whole chibi body from hood top to boots completely inside frame with generous empty margin on all four sides, nothing touching any edge. Only the psychic fire around the card is FLAT PURE RED (#FF0000). Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour around the whole figure."
+  },
+  {
+    "id": "f_intro_shuffle",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M1_A1_3.20",
+      "M1_A1_8.26"
+    ],
+    "subject_zh": "电影感特写：她双手（仅左手戴网格露指手套）在空中做出华丽的瀑布切牌，牌弧间缠绕炽热红焰轨迹",
+    "red_accent": "瀑布切牌弧线间跳动的灵能火焰丝带",
+    "prompt_core_en": "Dramatic cinematic close-up manga panel, 16:9 widescreen. Close-up of the same character's two hands performing a flashy mid-air cascade riffle shuffle of playing cards above a dark gothic card table: her LEFT hand wears the black fishnet fingerless glove, her RIGHT hand is bare; each hand has five accurate fingers cleanly gripping the card bridge. Cards cascade in a crisp geometric arc across the center with glowing psychic warp fire ribbons weaving between the cards. Background is dramatic radial ink shadows and gothic table rim. Only the psychic warp fire weaving between the cards is FLAT PURE RED (#FF0000). Everything else black ink and flat light-grey shading on white paper. Fills the frame edge to edge."
+  },
+  {
+    "id": "f_intro_table",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M1_A1_5.00",
+      "M1_A1_9.60"
+    ],
+    "subject_zh": "中远景对峙：哥特蜡烛圆桌对面，她双手抱胸靠椅背得意打量你，桌上刚发好两叠牌，身后哥特拱窗星光",
+    "red_accent": "她面前那叠牌边缘浮起的微弱红光",
+    "prompt_core_en": "Establishing medium-wide manga panel, 16:9 widescreen. Across an ornate gothic round table in an imperial starship lounge, the same character as reference leans back casually in a high-backed carved chair with arms crossed and a playful superior smirk, sizing up the viewer. Two neat stacks of playing cards sit on the table between them; faint psychic warp sparks hover along the edge of her cards. Tall wax candles, gothic columns, and a giant arched starship window fill the cabin background. Her face sits cleanly in the upper half of the frame. Only the psychic sparks near her cards are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_v1_hand_flood",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1800,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M2_A2_10.40",
+      "M2_A2_11.66"
+    ],
+    "subject_zh": "【新版合理张数+清晰牌面】第一人称手牌过多视角：玩家双手捏着10-11张杂乱烂牌正面全朝向镜头清晰可见花色点数，对面她翘脚捂嘴偷笑",
+    "red_accent": "none",
+    "prompt_core_en": "CRITICAL CARD-ORIENTATION RULE: The viewer is looking at their OWN hand of playing cards from behind/first-person, so the FRONT FACES (numbers and suit symbols: spades, hearts, clubs, diamonds) of the player's cards MUST face directly toward the camera/viewer—NEVER show the card backs facing the player! Draw classic crisp black-and-white playing card fronts with big readable corner numbers/letters and suit pips (2, 3, 4, 5, 7, 9, 10, J, Q, K, A with ♠ ♥ ♦ ♣). Strictly NO green chroma background—full black-and-white Japanese manga gothic starship cabin background edge to edge. Use attached reference ONLY for the imperial psyker girl's exact face, bob hair, devil-horn clips, cream winged-skull hood, cropped jacket with purity seals, and fishnet fingerless glove on LEFT hand only. Strictly TWO hands per character, no speech bubbles, no text captions outside the card ranks. First-person comedy manga panel, 16:9 widescreen. In the bottom foreground, the viewer's two armoured gloved hands hold an awkwardly wide, messy fan of about 10 to 11 playing cards (clearly too many cards to hold comfortably, slightly shaking with comic motion lines, NOT an absurd mountain of 40 cards)—crucially, EVERY card's FRONT FACE is turned directly toward the camera showing a hopeless jumble of mismatched white playing card faces with clear black rank numbers and suit pips (2♣, 3♦, 4♠, 5♥, 6♣, 7♦, 8♠, 9♣, 3♠, 4♦, NOT card backs!). Across the gothic round card table beyond the fanned cards sits the imperial psyker girl leaning back cockily with chunky boots kicked up on the table corner, laughing smugly behind her fishnet-gloved LEFT hand while holding one burning card in her bare right hand. Gothic ship cabin and starship window behind. Only the crisp hard-edged psychic flame on her one card is FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_v1_smug_chin",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1000,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M2_A2_12.38",
+      "M2_A2_25.48"
+    ],
+    "subject_zh": "中近景：她双肘撑桌、双手托腮歪头眯眼坏笑，看着你满手烂牌乐不可支，面前只剩两张牌",
+    "red_accent": "桌前两张牌边角微弱红光",
+    "prompt_core_en": "Medium close-up manga panel, 4:3. Same character as reference leaning forward with both elbows on the gothic card table, chin propped playfully on both hands (fishnet fingerless glove on LEFT hand only, bare right hand), head tilted with half-lidded teasing eyes and wide smug fang grin looking at the viewer's awful hand. Only two cards remain cleanly in front of her with faint psychic flame licks at their corners. Gothic cabin shadows behind. Face centered in upper two thirds. Only the faint psychic flames on the two cards are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_v1_point_laugh",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1200,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M2_A2_14.04",
+      "M3_B1_36.67",
+      "M5_A3_118.83"
+    ],
+    "subject_zh": "强透视大笑格：她身体前倾、右手食指笔直指向镜头嘲笑「杂鱼酱♡」，左手捂腹大笑、背景放射速度线",
+    "red_accent": "指尖跃动的一缕灵能红火花",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Dynamic foreshortened manga panel, 4:3. Same character leaning forward enthusiastically, pointing her bare right index finger straight at the viewer in exaggerated mockery while clutching her stomach with her fishnet-gloved LEFT hand (only two hands total, NO playing cards anywhere), laughing with eyes squinted shut in glee and fang flashing. Background is crisp black-and-white manga radial speed lines on white paper (ZERO green). Only one crisp hard-edged spark of FLAT PURE RED (#FF0000) near her pointing fingertip. Fills frame edge to edge."
+  },
+  {
+    "id": "k_v1_cheer",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": true,
+    "aspect": "3:4",
+    "display_width": 900,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M2_A2_19.74"
+    ],
+    "subject_zh": "半身立绘（底边贴对话框）：她双手握拳贴脸颊歪头假装可爱地加油「が〜んばれっ♡」，眼里满是促狭",
+    "red_accent": "none",
+    "prompt_core_en": "Waist-up manga character pose, 3:4 portrait. Same character as reference doing an exaggeratedly cute sarcastic cheering pose: both fists raised near her cheeks (LEFT hand with fishnet fingerless glove, right hand bare), head tilted, winking one eye with a mischievous fang smile as if teasingly cheering on a hopeless opponent. Left, right and top margins completely clear of canvas edge; waist ends cleanly at bottom edge. Pure black ink with flat light-grey midtone areas on white paper, no red. Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_v1_cards_tower",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "3:4",
+    "display_width": 640,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M2_A2_27.40",
+      "M5_A3_120.73"
+    ],
+    "subject_zh": "喜剧竖格：牌桌上玩家积攒的十多张废牌堆成摇摇欲坠的牌山轰然倾倒，几张牌冒出灵能红火花弹飞",
+    "red_accent": "撞碎牌山的一缕灵能红电弧",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Vertical comic gag manga panel, 3:4 portrait. Pure prop-focused comedic shot—NO full character standing next to it: a comically tall, crooked tower of fifteen messy playing cards on a carved gothic wooden table collapsing sideways in dramatic slow motion, cards tumbling and flying across a black-and-white hatched gothic ship cabin with crisp ink speed lines and sweat-drop motion sparks. One crisp jagged bolt of FLAT PURE RED (#FF0000) psychic energy strikes the base of the tower. ZERO green background. Fills frame edge to edge."
+  },
+  {
+    "id": "f_v1_coward_loom",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M2_A2_31.18"
+    ],
+    "subject_zh": "极低仰角压迫大格：她站起撑在桌沿居高临下俯视镜头，兜帽投下深阴影，双瞳发红光宣判「胆小鬼♡」",
+    "red_accent": "阴影兜帽下发光的双瞳虹膜",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Extreme low-angle intimidating manga panel, 16:9 widescreen. Same character standing up and leaning far over the gothic card table directly down at the viewer's perspective, BOTH hands (only two hands, NO cards in either hand; LEFT hand has fishnet glove) planted firmly down on the dark table edge. Her cream imperial hood casts deep hatched shadow over her upper brow while her sharp eyes gleam ominously down with a cruel fang smirk. Towering gothic cathedral ceiling and chandelier in black-and-white ink behind her. Only her glowing irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "k_chibi_mock",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 480,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M2_A2_16.00",
+      "M5_A3_116.89"
+    ],
+    "subject_zh": "Q版完整全身：双手叉腰仰天哈哈大笑，脚尖翘起超欠揍，四边留足纯绿边距",
+    "red_accent": "none",
+    "prompt_core_en": "Chibi 2.5-head-tall full-body version of the same character as reference (hood with winged-skull badge, devil-horn clips, cropped jacket, purity seals, fishnet glove on LEFT hand only, chunky boots). Pose: leaning back laughing loudly with both hands planted on her hips, eyes squeezed into happy arcs, mouth wide open showing tiny fang, one boot heel kicked up cockily. Whole chibi body completely inside frame with generous empty green margin on all four sides, nothing touching any edge. Black ink and flat light-grey shading only, no red. Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_b1_shhh",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_40.83",
+      "M6_B2_132.12"
+    ],
+    "subject_zh": "宽银幕特写：她把右手食指竖在唇前做「Shhh」嘘声手势，一缕红焰在指尖轻摇，双瞳冷艳戏谑",
+    "red_accent": "食指尖端跳动的一点灵能火苗与发光瞳孔",
+    "prompt_core_en": "Widescreen intimate close-up manga panel, 16:9. Same character as reference bringing her bare right index finger vertically up to her grinning lips in a teasing 'Shhh' hush gesture, head tilted slightly, sharp half-lidded eyes locked onto the viewer with quiet smugness. Her cream imperial hood frames her messy bob hair and devil-horn clips cleanly; subtle gothic window bokeh lines behind. Face in upper two thirds. Only a tiny dancing flame on her index fingertip and her glowing irises are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_wink",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_51.90",
+      "M3_B1_53.81",
+      "M3_B1_59.94",
+      "M5_A3_106.20"
+    ],
+    "subject_zh": "独立多格专用1：俏皮眨单眼吐舌、右手在眼旁比出歪斜V字手势，背后纯日漫集中线，整幅铺满无绿幕",
+    "red_accent": "none",
+    "prompt_core_en": "Full-frame expressive manga panel, 4:3. Same character as reference in a cheeky close-up bust shot: winking one eye tightly shut, sticking out her tongue playfully with a small fang, flashing a tilted peace sign with her bare right hand beside her cheek. Bold hand-inked manga focus lines and halftone shading fill the background cleanly to all four edges. Face centered in upper two thirds. Pure black ink and flat light-grey areas on white paper, no red. Fills the frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_cardburn",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_52.38",
+      "M3_B1_54.04"
+    ],
+    "subject_zh": "独立多格专用2：她左手网格露指手套夹住一张骷髅背牌，熊熊红焰缠绕牌面直冲格顶，背景深黑网点满幅（绝无硬切半截衣袖）",
+    "red_accent": "整张卡牌喷涌的灵能烈焰",
+    "prompt_core_en": "Full-frame dramatic prop close-up manga panel, 4:3. Close-up centered strictly on the same character's LEFT hand (wearing the black fishnet fingerless glove, accurate five fingers) holding a single gothic tarot-like playing card upright between index and middle finger; fierce psychic warp fire blazes upward off the card face in swirling flame tongues. No awkward half-cropped shoulder or head at the side edge—only the gloved hand, sleeve cuff entering cleanly from the bottom corner, the burning card, and intense dark hatched manga background filling all four edges. Only the psychic warp flames are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_lean",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M3_B1_52.85",
+      "M3_B1_54.28",
+      "M3_B1_58.12",
+      "M5_A3_108.00"
+    ],
+    "subject_zh": "独立多格专用3：镜头略倾，她斜着身子凑近镜头张嘴大笑露小虎牙，兜帽边角自然入框，背景速度线满幅",
+    "red_accent": "双眼瞳孔微红光",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Full-frame tilted manga bust panel, 4:3. Same character leaning close toward the camera at a jaunty Dutch angle, laughing gleefully with wide teasing eyes and open mouth showing her small fang, shoulders hunched forward playfully, hands lowered out of frame (NO holding cards). Background is bold black-and-white diagonal manga speed lines and flat light-grey screentone zones (ZERO green). Only her gleaming irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_smirk_side",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M3_B1_50.95",
+      "M3_B1_54.52",
+      "M5_A3_108.60",
+      "M6_B2_143.69"
+    ],
+    "subject_zh": "独立多格专用4：四分之三侧脸斜睨冷笑，嘴角极度上扬、眼尾拉长，暗调哥特窗影铺满背景",
+    "red_accent": "斜睨发光的眼瞳",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Full-frame sharp side-glance manga bust panel, 4:3. Same character in a tight three-quarter profile looking back over her shoulder with a razor-sharp sidelong smirk, half-lidded smug eyes, winged-skull emblem visible on her cream imperial hood, hands down out of frame (NO held playing card). Background is moody black-and-white gothic cathedral vertical shadows and dark hatching (ZERO green). Only her sidelong irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_fan",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_46.19",
+      "M3_B1_54.76",
+      "M6_B2_135.20"
+    ],
+    "subject_zh": "独立多格专用5：她展开一整把燃烧红焰的牌扇遮住鼻尖与嘴唇，只露出一双弯成月牙的狡黠笑眼，满幅铺满",
+    "red_accent": "牌扇上沿窜出的灵能火舌",
+    "prompt_core_en": "Full-frame dramatic manga panel, 4:3. Same character as reference holding a wide fanned hand of five playing cards right across the lower half of her face like an aristocratic fan, hiding her mouth while her sharp sly eyes peek over the burning card tops curving with wicked amusement; fishnet fingerless glove on her LEFT hand holding the fan. Bright psychic warp flames lick along the top edge of the card fan. Intense radial ink shadows fill the entire panel. Eyes centered in upper half. Only the psychic flames along the card edges are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_b1_grid_chin_up",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 900,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M3_B1_39.10",
+      "M3_B1_53.33",
+      "M3_B1_55.00",
+      "M6_B2_149.61"
+    ],
+    "subject_zh": "独立多格专用6：微微仰起下巴、鼻孔微扬的极致看垃圾眼神，单手撩发梢，背景浓墨反衬高光",
+    "red_accent": "none",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Full-frame haughty manga bust panel, 4:3. Same character tilting her chin up high looking down her nose at the viewer with supreme bratty disdain, eyelids drooping scornfully, crooked fang smirk; bare right fingers casually twirl a strand of her bob hair (NO playing cards anywhere, only one hand near hair). Background is heavy black ink gothic shadows with bright white-out rim highlight around her hood (ZERO green). Pure black ink and flat light-grey shading only, NO red. Fills frame edge to edge."
+  },
+  {
+    "id": "f_b1_dynamite",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1860,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M3_B1_62.60"
+    ],
+    "subject_zh": "第一副歌终结大跨页（=Dynamite= 33-4!）：灵能牌阵轰然炸裂，巨大红焰冲击波与漫天飞牌充斥屏幕，她在爆心前张臂狂笑",
+    "red_accent": "炸裂的灵能爆心能量环与火舌",
+    "prompt_core_en": "Explosive manga double-page spread, 16:9 widescreen. Same character as reference standing triumphantly in the foreground with arms thrown wide and laughing crazily as a colossal psychic explosion detonates right behind her, blasting dozens of playing cards, gothic debris, and jagged shockwave rings outward toward the camera. Intense solid black impact spikes and crisp white-out rays fill every corner. Face cleanly in upper center. Only the blazing core blast rings and flying psychic flame ribbons are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_c1_reload_hand",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M4_C1_67.00"
+    ],
+    "subject_zh": "【新版清晰强牌牌面】第二局重启第一人称特写：玩家双手紧攥5张崭新整齐强牌(10♥ J♥ Q♥ K♠ A♦)正面朝向镜头，对面她托腮静候",
+    "red_accent": "none",
+    "prompt_core_en": "CRITICAL CARD-ORIENTATION RULE: The viewer is looking at their OWN hand of playing cards from behind/first-person, so the FRONT FACES (numbers and suit symbols: spades, hearts, clubs, diamonds) of the player's cards MUST face directly toward the camera/viewer—NEVER show the card backs facing the player! Draw classic crisp black-and-white playing card fronts with big readable corner numbers/letters and suit pips (2, 3, 4, 5, 7, 9, 10, J, Q, K, A with ♠ ♥ ♦ ♣). Strictly NO green chroma background—full black-and-white Japanese manga gothic starship cabin background edge to edge. Use attached reference ONLY for the imperial psyker girl's exact face, bob hair, devil-horn clips, cream winged-skull hood, cropped jacket with purity seals, and fishnet fingerless glove on LEFT hand only. Strictly TWO hands per character, no speech bubbles, no text captions outside the card ranks. Determined first-person manga panel, 16:9 widescreen. In the lower center foreground, the viewer's worn armoured gloved hands firmly grip a crisp, neat fan of 5 fresh playing cards with energetic determination speed lines around them—crucially, ALL 5 cards have their FRONT FACES turned directly toward the camera showing a clean promising hand: 10 of Hearts, J of Hearts, Q of Hearts, K of Spades, A of Diamonds (crisp white playing card faces with sharp readable numbers/letters and suit symbols, NOT card backs!). Across the dark carved gothic wooden table inside a richly inked black-and-white cathedral starship cabin with candles, books, and arched star window sits the imperial psyker girl casually propping her chin on her fishnet-gloved LEFT hand, smirking patiently as she awaits your next move. Pure black ink and flat light-grey shading, NO red. Fills frame edge to edge."
+  },
+  {
+    "id": "f_c1_card_float",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1800,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M4_C1_73.57"
+    ],
+    "subject_zh": "间奏炫技宽幅：她闭着一只眼优雅拨动指尖，整副扑克牌被灵能红线牵引在桌面上方悬浮成旋转光环",
+    "red_accent": "牵引悬浮卡牌圆环的灵能火焰环带",
+    "prompt_core_en": "Stylish mid-song manga panel, 16:9 widescreen. Same character as reference seated across the gothic table, effortlessly levitating an entire ring of twenty playing cards orbiting in mid-air above the tabletop by flicking her fingers (fishnet glove on LEFT hand only). She wears a relaxed, show-off smirk with one eye closed playfully. Swirling psychic warp energy ribbon connects the orbiting cards. Gothic cathedral arches and candlelight behind. Face cleanly in upper center. Only the swirling psychic energy ribbon around the floating card halo is FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_c1_kicking_legs",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 960,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M4_C1_76.50"
+    ],
+    "subject_zh": "间奏生活感低机位：桌底侧面特写，她坐在高脚哥特椅上悠闲翘腿轻晃厚底长靴，短夹克下摆与纯洁封印飘条随节拍摆动",
+    "red_accent": "none",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Charming low-angle slice-of-life manga panel, 4:3. Camera positioned low underneath a carved gothic wooden card table inside a black-and-white stone starship cabin (ZERO green background): showing the same character from waist down sitting on a high carved chair, swinging her short-clad legs and chunky platform lace-up boots playfully in the air with crisp comic motion arcs, hanging purity seal strips fluttering, one stray playing card resting on the gothic floor tiles. Pure black ink and flat light-grey shading, NO red. Fills frame edge to edge."
+  },
+  {
+    "id": "f_c1_card_tower_build",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "3:4",
+    "display_width": 760,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M4_C1_79.00"
+    ],
+    "subject_zh": "间奏竖格：她百无聊赖用单手轻点，在桌上用灵能搭出一座反重力的悬浮纸牌高塔，嘴里叼着一张牌角",
+    "red_accent": "支撑纸牌塔尖的微弱灵能红光",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Vertical manga panel, 3:4 portrait. Inside a detailed black-and-white gothic starship cabin with tall candles and bookshelves (ZERO green background), the same character sits bored at the wooden table resting her cheek on her fishnet-gloved LEFT palm while her bare right hand carefully places the top card onto an impossible tall pyramid of playing cards, holding one extra card corner playfully between her lips. Only crisp small hard-edged sparks of FLAT PURE RED (#FF0000) float at the card pyramid apex. Fills frame edge to edge."
+  },
+  {
+    "id": "f_c1_side_glimpse",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M4_C1_81.63"
+    ],
+    "subject_zh": "间奏心动反差唯美大格：哥特大圆窗外漫天星海，她难得收起坏笑静静侧头望向星空，柔和星光勾勒她的睫毛与发丝，唯美恋爱氛围",
+    "red_accent": "窗边飘过的一丝温柔灵能星尘",
+    "prompt_core_en": "Rare breathtaking shoujo-meets-seinen manga panel, 16:9 widescreen. Same character as reference seen in a serene three-quarter side profile gazing quietly out a massive gothic arched starship window onto a sea of ink-drawn stars and nebulae. For one rare fleeting moment her bratty smirk softens into a calm, slightly mysterious gentle expression, fine ink hair strands catching luminous white-out starlight along her cream imperial hood and cheek. Delicate tiny psychic stardust motes drift near the window glass. Face cleanly in upper center-right. Only a few tiny drifting psychic motes near her fingertips are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_c1_sweat_freeze",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1100,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M4_C1_88.81",
+      "M5_A3_97.89",
+      "M7_D1_166.90"
+    ],
+    "subject_zh": "玩家视角冷汗僵局格：特写玩家发抖的戴手套手指悬在几张惨淡手牌上方犹豫不决，桌面投下她不耐烦的长影与大滴漫画冷汗",
+    "red_accent": "none",
+    "prompt_core_en": "Tense comedy manga panel, 4:3. Top-down angled shot of the viewer's gloved hand hovering frozen and trembling over a pathetic fanned hand of weak playing cards laid near the edge of the gothic table, unable to decide which card to play. Comedic bold ink sweat drops and anxious vertical gloom lines behind; the long ominous hooded silhouette shadow of the psyker girl stretches across the tabletop from the top edge. Pure black ink and flat light-grey areas on white paper, no red. Fills the frame edge to edge."
+  },
+  {
+    "id": "f_a3_impatient_tap",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M5_A3_95.89",
+      "M5_A3_99.82",
+      "M6_B2_144.80"
+    ],
+    "subject_zh": "催牌宽幅：她皱起秀眉鼓腮不耐烦地用指尖哒哒敲着桌面瞪向镜头「怎么还不出牌？」",
+    "red_accent": "指尖敲桌震出的红光波纹",
+    "prompt_core_en": "Sharp impatient manga panel, 16:9 widescreen. Same character as reference leaning forward onto the card table with brows furrowed in irritated disbelief, tapping her bare right index finger impatiently against the wooden surface with comic tap-impact rings while resting her chin on her fishnet-gloved LEFT palm, glaring straight at the viewer as if saying 'Why aren't you playing a card?!'. Gothic cabin backdrop with dark cross-hatched annoyance aura. Face in upper two thirds. Only small crackling psychic impact ripples around her tapping fingertip are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_a3_tsk_glare",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1840,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M5_A3_102.65"
+    ],
+    "subject_zh": "102.65 深停顿专用极近特写：死鱼眼极度嫌弃鄙视，嘴角歪撇咂舌「チッ」，背景纯白留白极度压迫",
+    "red_accent": "极冰冷微缩的发光红瞳孔",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Extreme deadpan contempt close-up manga panel, 16:9 widescreen. Very tight face-only close-up of the same character filling the frame (NO hands, NO playing cards anywhere): half-closed icy deadpan eyes glaring sideways with utter disgust, heavy hatched shadow under her cream imperial hood, lips twisted in a sharp irritated scoff. Stark high-contrast pure white-and-black manga background with thin razor tension lines (ZERO green). Only her tiny pinprick irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "k_a3_zako_lean",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": true,
+    "aspect": "4:3",
+    "display_width": 1000,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M5_A3_103.68"
+    ],
+    "subject_zh": "半身破格（底边贴框）：她大幅歪斜着身子双手插兜向前探头狂笑嘲讽，和 p_zako 截然不同的动态剪影",
+    "red_accent": "身侧飞散的两簇灵能红火星",
+    "prompt_core_en": "Dynamic waist-up manga character pose, 4:3 landscape. Same character as reference (ONLY match face, messy bob hair, devil-horn clips, cream winged-skull hood, cropped jacket with purity seals, black high-collar top, fishnet fingerless glove on LEFT hand only). DO NOT copy the reference pose or any playing card! Leaning deeply sideways toward the viewer with shoulders shrugged cockily and BOTH hands (EXACTLY TWO hands, NO playing cards anywhere) planted boldly on her hips/belt, head thrust forward in a wicked wide-open cackle showing her fang, hood flaring out. Clear empty flat green margin on top, left and right; waist ends cleanly at bottom edge. Tiny crisp hard-edged sparks near her collar in FLAT PURE RED (#FF0000), NO soft red glow, NO black background gradient. Background: perfectly uniform flat solid pure green (#00FF00) chroma key filling the entire background, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_a3_zako_zoom",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1000,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M5_A3_104.60",
+      "M5_A3_105.81",
+      "M6_B2_133.94",
+      "M6_B2_141.89",
+      "M6_B2_158.82"
+    ],
+    "subject_zh": "ざこ×24 专用鱼眼贴脸狂笑格：超广角镜头贴近她得意到变形边缘的鬼脸大笑，双手捧在嘴边大喊嘲讽（仅两手）",
+    "red_accent": "双瞳狂喜红光",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Exaggerated close-up wide-angle manga panel, 4:3. Same character thrusting her face right up to the camera, cupping EXACTLY TWO hands (bare right hand + fishnet-gloved LEFT hand, NO third hand, NO playing cards anywhere) around her wide-open laughing mouth shouting taunts straight at the viewer, eyes narrowed in wicked glee. Exploding pure black-and-white manga radial burst lines fill the background edge to edge (ZERO green). Only her gleaming irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "k_chibi_zako_spin",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 500,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M5_A3_106.00",
+      "M6_B2_144.20"
+    ],
+    "subject_zh": "Q版完整全身：捂着肚子笑到眼角飙泪、整个人笑倒倾斜的可爱Q版，四边留足纯绿边距",
+    "red_accent": "none",
+    "prompt_core_en": "Chibi 2.5-head-tall full-body version of the same character as reference (cream imperial hood with winged-skull badge, devil-horn clips, cropped jacket with purity seals, fishnet fingerless glove on LEFT hand only, chunky boots). Hilarious pose: doubling over laughing hysterically, clutching her belly with both hands, happy laugh tears flying off her squinted eyes, boots kicking playfully off balance. Whole chibi body completely inside frame with generous empty green margin on all four sides, nothing touching any edge. Black ink and flat light-grey shading only, no red. Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_a3_whisper_bet",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1840,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M5_A3_109.62"
+    ],
+    "subject_zh": "恶魔赌约名场面宽幅：她双手撑桌倾身逼近、几乎贴近屏幕，嘴角勾起致命诱惑的甜美坏笑说出「赢了我什么都听你的♡」",
+    "red_accent": "双瞳诱惑红光与耳畔一丝微弱红焰",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Captivating high-tension romance-bait manga panel, 16:9 widescreen. Same character leaning far forward across a dark carved gothic wooden card table very close to the viewer, BOTH hands (EXACTLY TWO hands total, NO third hand, NO floating cards; LEFT hand wears fishnet glove) resting flat on the dark wooden tabletop (ZERO green anywhere). Looking up through her lashes with an irresistibly sweet yet devilishly teasing fang smile. Soft black-and-white shoujo hatched light beams and gothic candlelight fill the background. Face in upper half. Only her shimmering irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_a3_loser_verdict",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1860,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M5_A3_122.67",
+      "M6_B2_147.40"
+    ],
+    "subject_zh": "败北者宣判大跨页：她高举一张燃烧炽烈红焰的王牌，背后灵能红焰化作巨大审判双翼轰然张开，气场全开",
+    "red_accent": "高举王牌与背后展开的灵能火焰双翼",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Epic boss-aura manga double-page spread, 16:9 widescreen. Low heroic angle of the same character inside a cavernous dark black-and-white gothic cathedral hall (ZERO green background): raising one glowing trump card high in her bare right hand, her fishnet-gloved LEFT hand on her hip, laughing down imperiously as massive hard-edged manga flames shaped like jagged wings erupt behind her back. Stark solid black vaulted shadows and white-out lightning streaks fill every corner. Only the crisp hard-edged flat red flames around the card and flame wings are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b2_burn_ace",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M6_B2_126.29",
+      "M6_B2_144.50"
+    ],
+    "subject_zh": "二副歌开局破防格：玩家打出的「红心王牌」悬浮在半空正被她的灵能红焰无情烧焦裂开，焦灰碎屑四散，背景是她微笑挥手的剪影",
+    "red_accent": "吞噬王牌的熊熊灵能烈焰",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Dramatic heartbreaker manga panel, 16:9 widescreen. Inside a dark black-and-white gothic ship cabin with dramatic speed lines (ZERO green background): extreme foreground close-up of a single Ace-of-Hearts playing card floating mid-air being ruthlessly incinerated and split down the middle by crisp hard-edged manga fire tongues and flying ink ash flakes. In the mid-background across the table, the same psyker character casually snaps her bare right fingers with a cruel smug grin. Only the crisp hard-edged psychic fire burning the card is FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "k_b2_card_storm",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "3:4",
+    "display_width": 920,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M6_B2_130.58",
+      "M6_B2_141.89",
+      "M6_B2_160.50"
+    ],
+    "subject_zh": "二副歌全身出格立绘：她因灵能悬浮半空、短夹克与纯洁封印飞扬，周身环绕一圈燃烧红焰的卡牌旋风，四边留足纯绿边距",
+    "red_accent": "环绕全身的卡牌旋风灵能焰带",
+    "prompt_core_en": "Full-body floating action pose, 3:4 portrait. Same character as reference levitating effortlessly mid-air in full psychic power, one knee bent playfully, arms outspread laughing triumphantly, her cream imperial hood, jacket hem, and purity seal strips whipping upward in wind; a spiral ribbon of ten playing cards wrapped in psychic warp fire orbits around her body. Entire figure from hood peak to chunky boots plus orbiting card spiral fits completely inside frame with generous empty green margin on all four sides, nothing touching any edge. Only the psychic flame trail on the orbiting cards is FLAT PURE RED (#FF0000). Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_b2_eyes_crazy",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1840,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M6_B2_139.95",
+      "M6_B2_151.36",
+      "M8_B3_177.08"
+    ],
+    "subject_zh": "二副歌狂气升级版眼部大特写：左手网格手套遮住半张脸、只露出一只燃起红焰瞳环的狂笑眼与咧开的虎牙嘴角",
+    "red_accent": "狂气发光的虹膜与眼角逸出的一丝灵能火苗",
+    "prompt_core_en": "Hyper-intense unhinged close-up manga panel, 16:9 widescreen. Extreme close-up of the same character as reference covering the right side of her face dramatically with her fishnet-gloved LEFT hand (accurate fingers slightly parted), exposing one razor-sharp glowing eye blazing with manic bratty amusement and a wide fang smirk curling up beneath. Intense dark hatched manga shadow lines and wild tension streaks fill all corners. Only her blazing iris and a tiny flame wisp escaping the outer eye corner are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "f_b2_final_bow",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M6_B2_154.75"
+    ],
+    "subject_zh": "「无聊的最终回·承让了」大格：她站起拎着衣摆优雅又欠揍地行谢幕屈膝礼，身后满地散落的败者扑克牌",
+    "red_accent": "脚边几张焦牌残留的红火花",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Mock-elegant theatrical manga panel, 16:9 widescreen. Inside a detailed black-and-white gothic cathedral lounge with scattered losing cards across the stone floor and tall candle pillars (ZERO green background): the same character stands beside the card table performing an exaggerated smug mock curtsy bow, BOTH hands (EXACTLY TWO hands, NO cards in hand; LEFT hand has fishnet glove) daintily pinching the sides of her cropped jacket hem, tilting her head with a victorious wink and fang grin. Only tiny hard-edged red embers on two floor cards are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b2_throne_boom",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1860,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M6_B2_162.27"
+    ],
+    "subject_zh": "终极王座 Dynamite 33-4 大跨页：她翘腿坐在高背哥特椅王座上单手托腮俯视，背后漫天牌雨与巨大灵能红焰爆炸云腾空",
+    "red_accent": "王座背后炸开的灵能红焰云与飞溅火牌",
+    "prompt_core_en": "Grand climax manga double-page spread, 16:9 widescreen. Low monumental view of the same character as reference reigning like a smug queen on a tall carved gothic high-backed chair, legs crossed carelessly, chin resting on one hand with a triumphant amused grin while an enormous stylized manga explosion cloud and swirling tempest of flaming playing cards erupt behind the chair. Stark dramatic ink contrast, floating paper shreds, and explosive action lines fill the entire 16:9 spread. Face cleanly in upper center. Only the erupting psychic flame plumes and glowing card sparks are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "k_chibi_dynamite",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 480,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M6_B2_153.18"
+    ],
+    "subject_zh": "Q版完整全身：坏笑着高举一枚冒着灵能红火引线的卡通小炸弹，四边留足纯绿边距",
+    "red_accent": "小炸弹引线喷出的灵能红火花",
+    "prompt_core_en": "Chibi 2.5-head-tall full-body version of the same character as reference (cream imperial hood with winged-skull badge, devil-horn clips, cropped jacket with purity seals, fishnet fingerless glove on LEFT hand only, chunky boots). Cheeky gag pose: grinning wickedly with fang showing while holding up a cute round cartoon dynamite bomb with a sizzling burning fuse spark in her right hand. Whole chibi body and bomb fit completely inside frame with generous empty green margin on all four sides, nothing touching any edge. Only the sizzling psychic spark on the bomb fuse is FLAT PURE RED (#FF0000). Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  },
+  {
+    "id": "f_d1_last_card_still",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1820,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M7_D1_169.00",
+      "M7_D1_171.65"
+    ],
+    "subject_zh": "171.65 静谧格「間」：极简肃静牌桌画面，木桌正中孤零零躺着最后一张空白扑克牌，画面右上方悬停着她戴网格手套的纤细手指",
+    "red_accent": "指尖极微弱的一点灵能红星芒",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Minimalist quiet manga panel (stillness beat), 16:9 widescreen. Calm, stark black-and-white ink composition of a dark polished gothic wooden tabletop with lots of quiet negative space and crisp wood grain lines (NO red airbrush glow, NO full-body character leaning in, NO held card in right hand): a single lonely face-down playing card rests dead center on the dark table; entering gracefully from the upper right edge is ONLY the character's slender fishnet-gloved LEFT hand, index fingertip hovering silently an inch above the card with one tiny crisp hard-edged star spark of FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_d1_surrender_lean",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1840,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M7_D1_172.23"
+    ],
+    "subject_zh": "「认输吧♡」甜美残忍逼宫格：她双手捧着自己双颊歪头露出天使般灿烂又残忍的笑容，眼神直勾勾盯着你",
+    "red_accent": "双眸中微微跃动的红光",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Sweetly cruel close-up manga panel, 16:9 widescreen. Same character cupping both of her own cheeks lightly with EXACTLY TWO hands (fishnet fingerless glove on LEFT hand only, bare right hand), tilting her head sweetly with an angelic yet devastatingly mocking fang smile looking straight into the viewer's eyes. Soft black-and-white sparkling manga tone backdrop with dark corner hatching. ABSOLUTELY NO TEXT, NO CAPTION, NO SPEECH BUBBLE, NO BORDER anywhere in the image. Face in upper two thirds. Only her gleaming irises are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b3_drop_it_1",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1100,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M8_B3_176.13",
+      "M8_B3_177.55"
+    ],
+    "subject_zh": "四连逼宫重锤1：她猛拍桌面俯身压迫，眼中闪过兴奋的灵能红光大喊「快出牌♡」",
+    "red_accent": "拍桌震起的红焰火星与双瞳",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. High-impact manga action close-up panel, 4:3. Same character leaning abruptly forward over a dark gothic card table, slamming her bare right palm down hard on the wood while her fishnet-gloved LEFT hand grips the table rim (EXACTLY TWO hands, NO cards in hand), shouting eagerly with wide wicked eyes and sharp fang. Explosive pure black-and-white manga speed lines and dust shockwaves fill the panel edge to edge (ZERO green). Only her glowing irises and crisp hard-edged crackling sparks under her slammed hand are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b3_drop_it_2",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "4:3",
+    "display_width": 1100,
+    "refs": [
+      "film/gen_full/f_intro_cover.png"
+    ],
+    "used_in": [
+      "M8_B3_176.60"
+    ],
+    "subject_zh": "四连逼宫重锤2：她戴网格手套的左手直指镜头前的最后一张牌，红焰从指节腾起，笑容狂傲逼人",
+    "red_accent": "左手网格手套指尖喷出的灵能红焰",
+    "prompt_core_en": "CRITICAL RULES: Use attached reference ONLY for character face, messy bob hair, devil-horn clips, cream winged-skull imperial hood, cropped jacket with purity seals, black high-collar top, and fishnet fingerless glove on LEFT hand only. DO NOT copy the reference pose or floating cards. Strictly TWO hands and TWO arms total (never a third hand). STRICTLY NO GREEN CHROMA BACKGROUND anywhere—draw a complete black-and-white Japanese manga background filling all four edges. STRICTLY NO soft red airbrush/glow—any red accent must be crisp flat hard-edged #FF0000 manga ink shapes. STRICTLY NO speech bubbles, NO text, NO English or Japanese letters anywhere. Fierce pointing close-up manga panel, 4:3. Same character thrusting her fishnet-gloved LEFT index finger straight toward the viewer's face in extreme dramatic perspective, her bare right hand lowered out of frame (NO held playing card), grinning wildly behind her pointing hand with fang bared. Crisp hard-edged inked manga flames (NO soft airbrush red fog!) swirl tightly around her pointing hand against stark black-and-white focus lines filling all four edges. Only the crisp hard-edged inked flames around her pointing hand are FLAT PURE RED (#FF0000). Fills frame edge to edge."
+  },
+  {
+    "id": "f_b3_defeat_spread",
+    "reuse": false,
+    "mode": "full",
+    "bleed_bottom": false,
+    "aspect": "16:9",
+    "display_width": 1900,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M8_B3_177.98"
+    ],
+    "subject_zh": "全片最终大跨页（败北宣言！）：她傲立牌局废墟中央张开双臂仰首大笑，漫天燃烧红焰的卡牌如暴雨倾盆而下，气势磅礴",
+    "red_accent": "暴雨般倾泻的灵能火焰牌雨与周身能量柱",
+    "prompt_core_en": "Ultimate finale manga double-page spread, 16:9 widescreen. Grand wide shot of the same character as reference standing victorious center-stage atop the chaotic aftermath of the card duel, arms flung wide open, head tilted back slightly in ecstatic smug triumph with fang gleaming, cream imperial hood and purity seal ribbons billowing wildly as a torrential storm of blazing playing cards and psychic energy pillars erupts around her inside the gothic cathedral cabin. Leave slightly calmer dark contrast space in the lower center for a dramatic stamp/UI. Face cleanly in upper center. Only the blazing psychic flames trailing the falling cards and twin energy pillars are FLAT PURE RED (#FF0000). Fills the frame edge to edge."
+  },
+  {
+    "id": "k_end_chibi_victory",
+    "reuse": false,
+    "mode": "key",
+    "bleed_bottom": false,
+    "aspect": "1:1",
+    "display_width": 560,
+    "refs": [
+      "film/gen/ref_char.png"
+    ],
+    "used_in": [
+      "M8_B3_180.35"
+    ],
+    "subject_zh": "片尾单行本奥付专用Q版：她怀里抱满赢来的一大摞扑克牌、右手得意比耶眨眼甜笑，完整全身四边留足纯绿边距",
+    "red_accent": "牌堆顶上跳动的一朵小小胜利红火苗",
+    "prompt_core_en": "Adorable finale chibi 2.5-head-tall full-body version of the same character as reference (cream imperial hood with winged-skull badge, devil-horn clips, cropped jacket with purity seals, fishnet fingerless glove on LEFT hand only, wide belt, shorts, chunky boots). Victory end-card pose: hugging a big stack of won playing cards smugly against her chest with her fishnet-gloved LEFT arm while flashing a cheerful proud peace sign with her bare right hand, winking with a cute satisfied fang grin, standing steady on both chunky boots. Whole chibi figure fits completely inside frame with generous empty green margin on all four sides, nothing touching any edge. Only one tiny cute celebratory psychic flame flickering atop the card stack is FLAT PURE RED (#FF0000). Background: flat solid pure green (#00FF00) chroma key, completely empty, thick closed black ink outer contour."
+  }
+]

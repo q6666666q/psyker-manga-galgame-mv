@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary
+*.wav binary
+film/full/fonts/LICENSE_DEJAVU whitespace=-blank-at-eol
+film/full/fonts/OFL_*.txt whitespace=-blank-at-eol
